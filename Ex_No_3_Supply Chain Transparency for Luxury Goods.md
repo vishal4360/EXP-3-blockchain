@@ -1,20 +1,20 @@
 # Aim:
 To develop a smart contract that tracks the supply chain of luxury goods, ensuring authenticity.
 # Algorithm:
-The manufacturer records product creation details on-chain.
+- The manufacturer records product creation details on-chain.
 
 
-The product moves through different supply chain checkpoints.
+- The product moves through different supply chain checkpoints.
 
 
-The ownership of the product can be transferred securely.
+- The ownership of the product can be transferred securely.
 
 
-Buyers can verify the product’s authenticity.
+- Buyers can verify the product’s authenticity.
 
 
 # Program:
-```
+```solidity
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.8.20;
 
@@ -49,20 +49,22 @@ contract LuxurySupplyChain {
 }
 ```
 # Expected Output:
-A luxury good (e.g., a Rolex watch) is registered on-chain.
+### A luxury good (e.g., a Rolex watch) is registered on-chain.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ff311e44-2fe6-408e-8c09-5db95793a34b" />
 
 
-Ownership is transferred at every checkpoint.
+### Ownership is transferred at every checkpoint.
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/1711c6c9-b5d0-44fa-a411-5c37349993bc" />
 
-Buyers can check the authenticity before purchasing.
+### Buyers can check the authenticity before purchasing.
+
+<img width="1916" height="927" alt="image" src="https://github.com/user-attachments/assets/85f4b999-5a91-4749-af06-4e2bd693c7bd" />
 
 
 # High-Level Overview:
-Helps prevent counterfeit luxury goods.
-
-
-Teaches real-world supply chain use cases.
+- Helps prevent counterfeit luxury goods.
+- Teaches real-world supply chain use cases.
 
 # RESULT : 
-
+Thus, the smart contract that tracks the supply chain of luxury goods is successfully implemented and the output is verified.
